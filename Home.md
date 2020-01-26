@@ -10,5 +10,8 @@
 ## Wiki
 [Json2Yaml for Dice - Wiki](https://github.com/lunzhiPenxil/json2yaml-for-dice/wiki)
 
+## 项目主页
+[json2yaml-for-dice - 一个针对骰子牌堆优化的转换器](http://benzenpenxil.xyz/json2yaml-for-dice/)
+
 ## 宣传
 本人的塔系骰娘小青果酱：[仑质/青果 - 依旧存在于此](http://benzenpenxil.xyz/oliva-still-here/)
