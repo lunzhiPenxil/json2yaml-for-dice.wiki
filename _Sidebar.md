@@ -1,0 +1,1 @@
+[首页](https://github.com/lunzhiPenxil/json2yaml-for-dice/wiki)
