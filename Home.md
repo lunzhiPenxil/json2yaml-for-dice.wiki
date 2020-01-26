@@ -24,5 +24,5 @@
 本人的塔系骰娘小青果酱：[仑质/青果 - 依旧存在于此](http://benzenpenxil.xyz/oliva-still-here/)
 
 ## 其它
-本牌堆转换器由仑质(BenzenPenxil)基于Python独立开发，在使用上遇到技术问题请加作者的群`青果批发车间(828786809)`进行沟通，或在项目的Github页面提交Issues。
+本牌堆转换器由仑质(BenzenPenxil)基于Python独立开发，在使用上遇到技术问题请加作者的群`青果批发车间(828786809)`进行沟通，或在项目的Github页面提交Issues。   
 ![群二维码](https://github.com/lunzhiPenxil/json2yaml-for-dice/blob/master/wiki/群二维码.jpg)
