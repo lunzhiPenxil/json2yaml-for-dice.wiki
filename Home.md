@@ -7,5 +7,8 @@
 ## 获取工具
 请移步[Release页面](https://github.com/lunzhiPenxil/json2yaml-for-dice/releases)。
 
+## Wiki
+[Json2Yaml for Dice - Wiki](https://github.com/lunzhiPenxil/json2yaml-for-dice/wiki)
+
 ## 宣传
 本人的塔系骰娘小青果酱：[仑质/青果 - 依旧存在于此](http://benzenpenxil.xyz/oliva-still-here/)
